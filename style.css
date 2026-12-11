@@ -1,0 +1,41 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'Times New Roman';
+    margin-bottom: 5px;
+}
+h3{
+    text-align: center;
+}
+p{
+    color: rgb(96, 99, 51);
+    text-align: justify;
+    font-family: 'Times New Roman';
+}
+.profile{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-position: center;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 4px solid black ;
+}
+form{
+    text-align: center;
+}
+.contactbox{
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 2px solid black;
+    text-align: center;
+    
+}
+body{
+    background-color: #afc9d5;
+}
+h2{
+    margin-top: 5px;
+}
